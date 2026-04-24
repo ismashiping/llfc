@@ -2,7 +2,7 @@
 #define MAINWINDOW_H
 
 #include <QMainWindow>
-
+#include "wizard.h"
 QT_BEGIN_NAMESPACE
 namespace Ui {
 class MainWindow;
@@ -16,8 +16,10 @@ class MainWindow : public QMainWindow
 public:
     explicit MainWindow(QWidget *parent = nullptr);
     ~MainWindow() override;
-
+    void SlotCreatePro();
+    void SlotOpenPro();
 private:
     Ui::MainWindow *ui;
+    Wizard * create_pro;
 };
 #endif // MAINWINDOW_H
